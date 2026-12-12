@@ -5,7 +5,7 @@ import { chmodSync, mkdirSync, readFileSync, statSync, writeFileSync } from "nod
 import { dirname } from "node:path";
 
 const LINE =
-  "BTC closes tomorrow at $48,800 as traders front-run Monday's spot ETF inflows and aggressive perp bids punch through thin weekend books.";
+  "BTC closes tomorrow at $48,800 as traders front-run Monday's spot ETF inflows, pushing aggressive perp bids through thin weekend books.";
 
 const out = process.env.ENTRY_OUT ?? "/output/entry.txt";
 
